@@ -1,8 +1,7 @@
 
-# Commit Message Convention에 대한 안내문
-
-- 컨벤션을 지키는 것은 프로젝트 관리와 협업에 있어서 중요한 부분
-- 서로의 작업을 이해하고 효율적이고 안정적으로 관리하도록 함
+# 도입 이유
+컨벤션을 지키는 것은 프로젝트 관리와 협업에 있어서 중요한 부분
+서로의 작업을 이해하고 효율적이고 안정적으로 관리하도록 함
 
 ## type: Subject 형식
 
@@ -84,13 +83,13 @@
 > 3. merge하기(현 위치: develop) -> git merge 새브랜치명
 > 4. push하기(현 위치: develop) -> git push origin develop
 
+### 기타
 - git branch
 모든 로컬 브랜치 조회
 
 - git branch -r
 모든 원격 브랜치 조회
 
-### 기타
 - git status
 로컬 브랜치에서 작업 디렉토리와 스테이징 영역의 현재 파일 상태 확인
 
