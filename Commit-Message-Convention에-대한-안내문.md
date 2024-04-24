@@ -1,7 +1,7 @@
 
 # 도입 이유
-컨벤션을 지키는 것은 프로젝트 관리와 협업에 있어서 중요한 부분
-서로의 작업을 이해하고 효율적이고 안정적으로 관리하도록 함
+* 컨벤션을 지키는 것은 프로젝트 관리와 협업에 있어서 중요한 부분
+* 서로의 작업을 이해하고 효율적이고 안정적으로 관리하도록 함
 
 ## type: Subject 형식
 
@@ -37,11 +37,85 @@
     * Prevent: 방지
     * Move: 이동
     * Rename: 이름 변경
-  
-  **예시)**
-  
-	feat: 회원 가입 기능 구현
-	fix: 버그 수정
+
+
+<details>
+<summary> 예시) </summary>
+<div markdown="1">
+ 1. feat<br>
+ * feat: 로그인 기능 구현 <br>
+ * feat: 상품 검색 기능 추가 <br>
+ * feat: 이메일 알림 기능 개발 <br>
+ * feat: 실시간 채팅 기능 구현 <br>
+ * feat: 파일 업로드 기능 추가 <br>
+ 2. fix <br>
+ * fix: 로그인 시간 초과 오류 수정 <br>
+ * fix: 상품 이미지 로딩 문제 해결 <br>
+ * fix: 주문 취소 버튼 클릭 안 되는 버그 수정 <br>
+ * fix: 결제 오류 수정 <br>
+ * fix: 장바구니 갱신 오류 수정 <br>
+ 3. design <br>
+ * design: 메인 페이지 레이아웃 변경 <br>
+ * design: 상품 목록 카드 디자인 업데이트 <br>
+ * design: 새로운 로고 및 아이콘 추가 <br>
+ * design: 모바일 뷰포트 디자인 수정 <br>
+ * design: 버튼 스타일 변경 <br>
+ 4. refactor <br>
+ * refactor: 상품 상세 페이지 코드 정리 <br>
+ * refactor: 로그인 인증 로직 개선 <br>
+ * refactor: 장바구니 관련 코드 리팩토링 <br>
+ * refactor: 주문 처리 로직 개선 <br>
+ * refactor: API 요청 코드 리팩토링 <br>
+ 5. docs <br>
+ * docs: 회원가입 안내 문서 업데이트 <br>
+ * docs: API 문서 보강 <br>
+ * docs: 사용자 매뉴얼 업데이트 <br>
+ * docs: 프로젝트 README.md 수정 <br>
+ * docs: 개발 가이드 문서 작성 <br>
+ 6.!BREAKING CHANGE <br>
+ * !BREAKING CHANGE: 사용자 모델 구조 변경 <br>
+ * !BREAKING CHANGE: API 응답 형식 변경 <br>
+ * !BREAKING CHANGE: 기존 함수 시그니처 변경 <br>
+ * !BREAKING CHANGE: 데이터베이스 스키마 수정 <br>
+ * !BREAKING CHANGE: 라이브러리 버전 업데이트 <br>
+ 7. !HOTFIX <br>
+ * !HOTFIX: 로그인 시스템 보안 취약점 수정 <br>
+ * !HOTFIX: 상품 주문 오류 긴급 수정 <br>
+ * !HOTFIX: 잘못된 요청으로 인한 데이터 손실 수정 <br>
+ * !HOTFIX: 서비스 다운 이슈 빠른 대응 <br>
+ * !HOTFIX: 보안 강화를 위한 취약점 수정 <br>
+ 8. comment <br>
+ * comment: 로그인 함수에 주석 추가 <br>
+ * comment: 코드 리뷰 후 주석 수정 <br>
+ * comment: 사용자 입력 폼에 설명 주석 추가 <br>
+ * comment: 복잡한 로직에 대한 설명 주석 추가 <br>
+ * comment: 임시 디버깅용 주석 추가 <br>
+ 9. test <br>
+ * test: 상품 검색 기능에 대한 유닛 테스트 추가<br> 
+ * test: 사용자 인증 로직에 대한 테스트 케이스 작성<br> `
+ * test: API 응답 데이터 검증을 위한 테스트 추가 <br>
+ * test: UI 컴포넌트에 대한 테스트 코드 작성 <br>
+ * test: 리팩토링 후 기능 동작 여부 확인하는 테스트 케이스 추가 <br>
+ 10. chore <br>
+ * chore: Webpack 설정 업데이트 <br>
+ * chore: 프로젝트 의존성 라이브러리 업그레이드 <br>
+ * chore: 빌드 스크립트 수정 <br>
+ * chore: 배포 자동화 스크립트 변경 <br>
+ * chore: 프로젝트 폴더 구조 변경 <br>
+ 11. rename <br>
+ * rename: 컴포넌트 파일명 변경 <br>
+ * rename: 이미지 폴더명 수정 <br>
+ * rename: 라우터 경로명 변경 <br>
+ * rename: 스타일 시트 파일명 변경 <br>
+ * rename: 서비스 모듈 파일명 수정 <br>
+ 12. remove <br>
+ * remove: 더 이상 사용되지 않는 컴포넌트 파일 삭제 <br>
+ * remove: 불필요한 이미지 파일 제거 <br>
+ * remove: 사용되지 않는 라이브러리 폴더 삭제 <br>
+ * remove: 임시로 생성된 파일 삭제 <br>
+ * remove: 불필요한 문서 파일 제거 <br>
+</div>
+</details>
 
 ## 주요 명령어
 ### 버전 관리 관련
